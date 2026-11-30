@@ -15,7 +15,10 @@ jobs:
           python-version: "3.12"
 
       - name: Pasang ffmpeg, espeak-ng, dan font
-        run: | sudo apt-get update sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core 
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
+
       - name: Pasang paket Python
         run: pip install pillow numpy edge-tts
 
